@@ -101,21 +101,7 @@ Plataforma médica de escritorio para gestión integral de pacientes, triaje aut
 **Rol:** Creador Principal
 
 </div>
-<td width="50%">
 
-### 🛒 Servi
-
-**Marketplace de Servicios para Perú**
-
-🌐 https://www.oficioapp.org.pe/
-
-Marketplace de servicios con geolocalización inteligente, búsqueda jerárquica, integración con WhatsApp API, panel administrativo, gestión de proveedores y métricas en tiempo real.
-
-**Stack:** Flutter • NestJS • Next.js • PostgreSQL • Redis • Supabase • Socket.io • Firebase • MercadoPago
-
-**Rol:** Founder & Lead Developer
-
-</td>
 ---
 
 📈 GitHub Analytics

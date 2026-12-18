@@ -102,6 +102,24 @@ Plataforma médica de escritorio para gestión integral de pacientes, triaje aut
 
 </div>
 
+<br>
+
+<div align="center">
+
+### 🏭 ORCA MFG ERP
+
+🌐 https://erp-cc.cc-manufacturing.workers.dev/
+
+📦 https://github.com/L3x-00/ERP-CC
+
+ERP de manufactura para el ciclo completo: comercial (RFQ, pipeline y propuestas), órdenes, planeación y capacidad, piso de taller, entregas, cobranza, tesorería, compras, gastos, facturación interna y dashboard por rol, con seguridad RLS y pruebas automatizadas.
+
+**Stack:** Next.js • React • TypeScript • Tailwind CSS • Supabase • PostgreSQL • Cloudflare Workers • Vitest • Playwright • pgTAP
+
+**Rol:** Desarrollador Principal
+
+</div>
+
 ---
 
 📈 GitHub Analytics

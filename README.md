@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="1536" height="1024" alt="ChatGPT Image 12 jun 2026, 21_43_46" src="https://github.com/user-attachments/assets/73c6f82a-2efe-407b-b3d7-c2265b7c93d3" />
+  <img width="1536" height="1024" alt="Alexander Huanaco Quispe - Full Stack Developer" src="https://raw.githubusercontent.com/L3x-00/L3x-00/main/assets/profile-banner.png" />
 </div>
 
 # 🛠️ Tech Stack
@@ -46,12 +46,51 @@ ChatGPT • Claude • Gemini • DeepSeek • GitHub Copilot • Z.ai
 </table>
 
 ---
-# 🏆 Proyectos Destacados
+
+## 🏆 Proyectos Destacados
 
 <table>
 <tr>
 
-<td width="50%">
+<td width="50%" valign="top">
+
+### 🤖 AVEND ASESOR
+
+**Orientación documental con IA para el sector educativo peruano**
+
+🌐 https://avend-asesor-web.vercel.app/
+
+📦 https://github.com/AVEND2030/AvendAsesor
+
+Plataforma SaaS con arquitectura RAG que responde consultas de docentes, auxiliares y directivos con citas verificables, sustentadas en las fuentes documentales de la plataforma.
+
+**Stack:** Next.js • React • TypeScript • Tailwind CSS • NestJS • PostgreSQL • Supabase • OpenAI • RAG
+
+**Rol:** Desarrollador Full Stack
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🏭 ORCA MFG ERP
+
+🌐 https://erp-cc.cc-manufacturing.workers.dev/
+
+📦 https://github.com/L3x-00/ERP-CC
+
+ERP de manufactura para el ciclo completo: comercial (RFQ, pipeline y propuestas), órdenes, planeación y capacidad, piso de taller, entregas, cobranza, tesorería, compras, gastos, facturación interna y dashboard por rol, con seguridad RLS y pruebas automatizadas.
+
+**Stack:** Next.js • React • TypeScript • Tailwind CSS • Supabase • PostgreSQL • Cloudflare Workers • Vitest • Playwright • pgTAP
+
+**Rol:** Desarrollador Principal
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
 
 ### 🛒 Servi
 
@@ -67,7 +106,7 @@ Marketplace de servicios con geolocalización inteligente, búsqueda jerárquica
 
 </td>
 
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🚗 Xtreme Performance
 
@@ -84,11 +123,10 @@ Software empresarial para talleres automotrices con control RBAC, auditoría té
 </td>
 
 </tr>
-</table>
 
-<br>
+<tr>
 
-<div align="center">
+<td colspan="2" width="100%" valign="top">
 
 ### 🏥 Policlínico San Pedro
 
@@ -100,25 +138,10 @@ Plataforma médica de escritorio para gestión integral de pacientes, triaje aut
 
 **Rol:** Creador Principal
 
-</div>
+</td>
 
-<br>
-
-<div align="center">
-
-### 🏭 ORCA MFG ERP
-
-🌐 https://erp-cc.cc-manufacturing.workers.dev/
-
-📦 https://github.com/L3x-00/ERP-CC
-
-ERP de manufactura para el ciclo completo: comercial (RFQ, pipeline y propuestas), órdenes, planeación y capacidad, piso de taller, entregas, cobranza, tesorería, compras, gastos, facturación interna y dashboard por rol, con seguridad RLS y pruebas automatizadas.
-
-**Stack:** Next.js • React • TypeScript • Tailwind CSS • Supabase • PostgreSQL • Cloudflare Workers • Vitest • Playwright • pgTAP
-
-**Rol:** Desarrollador Principal
-
-</div>
+</tr>
+</table>
 
 ---
 
